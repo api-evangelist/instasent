@@ -64,44 +64,59 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Instasent offers a cloud‑based messaging platform that enables businesses to send SMS, RCS and WhatsApp messages. It combines a customer data platform with AI agents that help create segments, draft campaigns and automate flows, while providing a robust API and extensive integrations for developers.
+Instasent is messaging infrastructure for marketing: RCS and SMS campaigns and automated flows, built on your own customer data. The Platform APIs cover contacts, audiences, segments, campaigns, flows, data sources and analytics, and the A2P Messaging API sends single and bulk SMS and RCS from code, with signed webhooks, number lookup and official SDKs. A remote MCP server lets AI assistants read a project and prepare drafts.
 
-**Areas:** Company · Messaging · SMS · RCS · WhatsApp · AI · Marketing
+**Areas:** Company · Messaging · SMS · RCS · Artificial Intelligence · Marketing · MCP · AI Agents · Customer Data Platform
 
 ## Instasent on APIs.io
 
 Everything profiled for Instasent is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/instasent/](https://apis.io/providers/instasent/)** — or go straight to one of the APIs or properties below.
 
-### APIs (24)
+### APIs (27)
 
-- [Instasent Account API](https://apis.io/apis/instasent/instasent-account-api/) — Account related operations
+- [Instasent Account API](https://apis.io/apis/instasent/instasent-account-api/) — Read the balance of an Instasent account.
 - [Instasent Analytics API](https://apis.io/apis/instasent/instasent-analytics-api/) — Curated Analytics & Reporting endpoints. A small, bounded, strongly-typed reporting surface over the same engines that power the dashboard. Reports come in…
 - [Instasent Attention API](https://apis.io/apis/instasent/instasent-attention-api/) — What has broken, or is about to, for a project and the organization behind it. The counterpart of readiness: readiness answers what is left to configure,…
 - [Instasent Audience API](https://apis.io/apis/instasent/instasent-audience-api/) — Audience contact management, search, and filtering endpoints
-- [Instasent Automation API](https://apis.io/apis/instasent/instasent-automation-api/) — Automation management endpoints for viewing automation details
-- [Instasent Campaign API](https://apis.io/apis/instasent/instasent-campaign-api/) — Campaign management endpoints for viewing campaign details
-- [Instasent Contacts API](https://apis.io/apis/instasent/instasent-contacts-api/) — The contacts API from Instasent — 2 operation(s) for contacts.
+- [Instasent Automation API](https://apis.io/apis/instasent/instasent-automation-api/) — List and read sequence automations.
+- [Instasent Campaign API](https://apis.io/apis/instasent/instasent-campaign-api/) — List and read campaigns, create, edit and delete drafts, and estimate their reach and cost. Sending is confirmed in the dashboard.
+- [Instasent Contacts API](https://apis.io/apis/instasent/instasent-contacts-api/) — Add, update and delete contacts in one Instasent data source, in batches.
 - [Instasent Datasource API](https://apis.io/apis/instasent/instasent-datasource-api/) — Data source management endpoints for creating and managing data sources
-- [Instasent Events API](https://apis.io/apis/instasent/instasent-events-api/) — The events API from Instasent — 1 operation(s) for events.
-- [Instasent Flow API](https://apis.io/apis/instasent/instasent-flow-api/) — Flow discovery endpoints (read-only): list flows and their versions to find the ids the flow analytics endpoints take. Flows are built and managed in the…
+- [Instasent Events API](https://apis.io/apis/instasent/instasent-events-api/) — Push customer events into one Instasent data source, in batches that are safe to retry.
+- [Instasent Flow API](https://apis.io/apis/instasent/instasent-flow-api/) — Manage automation flows: list flows and versions, create a flow with a draft, validate or replace the draft, and read templates and limits.
 - [Instasent General API](https://apis.io/apis/instasent/instasent-general-api/) — General API endpoints for authentication and organization information
-- [Instasent Lookup API](https://apis.io/apis/instasent/instasent-lookup-api/) — Lookup related operations
+- [Instasent Lookup API](https://apis.io/apis/instasent/instasent-lookup-api/) — Request HLR number lookups and read their results and prices.
 - [Instasent OAuth API](https://apis.io/apis/instasent/instasent-oauth-api/) — OAuth 2.1 endpoints — Dynamic Client Registration, the token endpoint, and the discovery metadata that lets a client find them. They exist so a third-party…
-- [Instasent Price API](https://apis.io/apis/instasent/instasent-price-api/) — Price related operations
 - [Instasent Project API](https://apis.io/apis/instasent/instasent-project-api/) — Project management and configuration endpoints
-- [Instasent Rcs Sender API](https://apis.io/apis/instasent/instasent-rcs-sender-api/) — RCS sender (agent) management endpoints
+- [Instasent RCS Sender API](https://apis.io/apis/instasent/instasent-rcs-sender-api/) — RCS sender (agent) management endpoints
 - [Instasent Readiness API](https://apis.io/apis/instasent/instasent-readiness-api/) — Setup readiness endpoints — "what's left to configure" and "what needs attention" for a project or one of its channels, plus the real per-country send…
 - [Instasent Registration API](https://apis.io/apis/instasent/instasent-registration-api/) — A country's registration paperwork for one sender: sign a letter, allowlist a verifier, email an operator. Not the setup checklist, which is product…
 - [Instasent Segment API](https://apis.io/apis/instasent/instasent-segment-api/) — Segment management endpoints for creating and managing audience segments
-- [Instasent Sms API](https://apis.io/apis/instasent/instasent-sms-api/) — Sms related operations
-- [Instasent Sms Sender API](https://apis.io/apis/instasent/instasent-sms-sender-api/) — SMS sender management endpoints
-- [Instasent Specifications API](https://apis.io/apis/instasent/instasent-specifications-api/) — The specifications API from Instasent — 4 operation(s) for specifications.
+- [Instasent SMS Sender API](https://apis.io/apis/instasent/instasent-sms-sender-api/) — SMS sender management endpoints
+- [Instasent Specifications API](https://apis.io/apis/instasent/instasent-specifications-api/) — Read a data source and the attribute and event specifications it accepts.
 - [Instasent Stream API](https://apis.io/apis/instasent/instasent-stream-api/) — Stream endpoints for ingesting contacts and events into data sources
-- [Instasent Third Party API](https://apis.io/apis/instasent/instasent-third-party-api/) — Other endpoints intendend for external services integration
+- [Instasent Third Party API](https://apis.io/apis/instasent/instasent-third-party-api/) — Endpoints intended for external service integration.
+- [Instasent Media API](https://apis.io/apis/instasent/instasent-media-api/) — The project's media library: the images, videos, audio and documents a project uses in its messages (an RCS media or card takes a file's public `url`). Read…
+- [Instasent Price API](https://apis.io/apis/instasent/instasent-price-api/) — Price related operations
+- [Instasent Rcs API](https://apis.io/apis/instasent/instasent-rcs-api/) — Rcs related operations
+- [Instasent SMS API](https://apis.io/apis/instasent/instasent-sms-api/) — Sms related operations
+- [Instasent Webhook API](https://apis.io/apis/instasent/instasent-webhook-api/) — Outgoing event webhooks: receive events (webhooks) from Instasent in your own software. Manage webhook destinations, browse the event catalog, read the…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Instasent Webhooks](https://apis.io/asyncapis/instasent/instasent-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [Instasent Platform MCP](https://apis.io/servers/instasent/instasent-platform-mcp/)
 
 #### Agentic access (1)
 
@@ -109,16 +124,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Instasent Agentic Access](https://apis.io/agentic-access/instasent/instasent-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (43)
 
 The data models the API reads and writes.
 
+- [AnalyticsCompareResponse](https://apis.io/schemas/instasent/instasent-analytics-compare-response/)
+- [Series report (grouped)](https://apis.io/schemas/instasent/instasent-analytics-series-grouped-report/)
+- [Series report](https://apis.io/schemas/instasent/instasent-analytics-series-report/)
+- [AnalyticsValuesResponse](https://apis.io/schemas/instasent/instasent-analytics-values-response/)
+- [Attention report](https://apis.io/schemas/instasent/instasent-attention-response/)
 - [AttributeSpec](https://apis.io/schemas/instasent/instasent-attribute-spec/)
 - [AudienceContext](https://apis.io/schemas/instasent/instasent-audience-context/)
 - [CampaignSummary](https://apis.io/schemas/instasent/instasent-campaign-summary/)
 - [FlowTemplate](https://apis.io/schemas/instasent/instasent-flow-template/)
-- [ResponseProjectItem](https://apis.io/schemas/instasent/instasent-response-project-item/)
-- [ResponseSmsItem](https://apis.io/schemas/instasent/instasent-response-sms-item/)
+- [ListMetadata](https://apis.io/schemas/instasent/instasent-list-metadata/)
+- [MediaFile](https://apis.io/schemas/instasent/instasent-media-file/)
+- [MediaFileDetail](https://apis.io/schemas/instasent/instasent-media-file-detail/)
+- [MediaFolder](https://apis.io/schemas/instasent/instasent-media-folder/)
+- [MediaUpload](https://apis.io/schemas/instasent/instasent-media-upload/)
+- [MediaUploadCreate](https://apis.io/schemas/instasent/instasent-media-upload-create/)
+- [MediaUsage](https://apis.io/schemas/instasent/instasent-media-usage/)
+- [Authorization server metadata](https://apis.io/schemas/instasent/instasent-oauth-authorization-server-metadata/)
+- [OAuth client registration request](https://apis.io/schemas/instasent/instasent-oauth-client-registration-request/)
+- [OAuth client registration response](https://apis.io/schemas/instasent/instasent-oauth-client-registration-response/)
+- [Protected resource metadata](https://apis.io/schemas/instasent/instasent-oauth-protected-resource-metadata/)
+- [OAuth token request](https://apis.io/schemas/instasent/instasent-oauth-token-request/)
+- [OAuth token response](https://apis.io/schemas/instasent/instasent-oauth-token-response/)
+- [ReadinessReport](https://apis.io/schemas/instasent/instasent-readiness-report/)
+- [Recommendation report](https://apis.io/schemas/instasent/instasent-recommendation-response/)
+- [ResponseAutomationItem](https://apis.io/schemas/instasent/instasent-response-automation-item/)
+- …and 18 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -126,11 +161,34 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Instasent Context](https://apis.io/jsonld/instasent/instasent-context/)
 
-#### Overlays (1)
+#### Overlays (24)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Instasent Product Overlay](https://apis.io/overlays/instasent/instasent-product-overlay/)
+- [Instasent Account Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-account-api-phrasing-overlay/)
+- [Instasent Analytics Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-analytics-api-phrasing-overlay/)
+- [Instasent Attention Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-attention-api-phrasing-overlay/)
+- [Instasent Audience Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-audience-api-phrasing-overlay/)
+- [Instasent Automation Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-automation-api-phrasing-overlay/)
+- [Instasent Campaign Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-campaign-api-phrasing-overlay/)
+- [Instasent Contacts Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-contacts-api-phrasing-overlay/)
+- [Instasent Datasource Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-datasource-api-phrasing-overlay/)
+- [Instasent Events Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-events-api-phrasing-overlay/)
+- [Instasent Flow Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-flow-api-phrasing-overlay/)
+- [Instasent General Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-general-api-phrasing-overlay/)
+- [Instasent Lookup Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-lookup-api-phrasing-overlay/)
+- [Instasent Oauth Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-oauth-api-phrasing-overlay/)
+- [Instasent Price Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-price-api-phrasing-overlay/)
+- [Instasent Project Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-project-api-phrasing-overlay/)
+- [Instasent Rcs Sender Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-rcs-sender-api-phrasing-overlay/)
+- [Instasent Readiness Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-readiness-api-phrasing-overlay/)
+- [Instasent Registration Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-registration-api-phrasing-overlay/)
+- [Instasent Segment Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-segment-api-phrasing-overlay/)
+- [Instasent Sms Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-sms-api-phrasing-overlay/)
+- [Instasent Sms Sender Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-sms-sender-api-phrasing-overlay/)
+- [Instasent Specifications Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-specifications-api-phrasing-overlay/)
+- [Instasent Stream Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-stream-api-phrasing-overlay/)
+- [Instasent Third Party Api Phrasing Overlay](https://apis.io/overlays/instasent/instasent-third-party-api-phrasing-overlay/)
 
 #### Governance rules (1)
 
@@ -150,6 +208,12 @@ Authentication, trust centre, and vulnerability disclosure.
 The permissions the API asks for.
 
 - [Instasent Scopes](https://apis.io/scopes/instasent/instasent-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Instasent Plans Pricing](https://apis.io/plans/instasent/instasent-plans-pricing/)
 
 #### Rate limits (1)
 
@@ -175,44 +239,64 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 61.6** — strong · rubric 0.25.0 · scored 2026-10-28
+**Kin Score 70.1** — exemplar · rubric 0.47.0 · scored 2027-01-01
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 62.2 |
-| Contract governance | 79.1 |
-| Operational transparency | 44.2 |
-| Developer ergonomics | 64.3 |
-| Access clarity | 44.7 |
+| Discoverability | 90.0 |
+| Contract quality | 74.9 |
+| Contract governance | 22.0 |
+| Operational transparency | 57.1 |
+| Developer ergonomics | 72.1 |
+| Access clarity | 63.8 |
 
-**Agent readiness 53.0** — agent-ready (gated down from agent-native)
+**Agent readiness 76.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | verified |
+| MCP Server | verified |
 | Auth Clarity | served (partial credit) |
-| Idempotency | — |
+| Idempotency | documented (partial credit) |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
-| Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | — |
-| Agent Skills | — |
-| Well Known Catalog | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | partial |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | partial |
+| Billing Self Service API | na |
+| Account Automation | open |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | most |
 
-**Regulatory alignment 32.8** — Telecommunications
+**Regulatory alignment 36.9** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/instasent/](https://apis.io/providers/instasent/).
 
